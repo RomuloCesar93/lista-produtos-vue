@@ -1,48 +1,31 @@
-<<<<<<< HEAD
-# projeto-v
+# Lista de Produtos
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicação desenvolvida com Vue.js 3 para praticar conceitos fundamentais de desenvolvimento frontend.
 
-## Recommended IDE Setup
+## Funcionalidades
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Adicionar produtos à lista.
+- Excluir produtos.
+- Exibir os produtos dinamicamente.
 
-## Recommended Browser Setup
+## Tecnologias utilizadas
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- Vue.js 3
+- JavaScript
+- HTML5
+- CSS3
 
-## Customize configuration
+## Conceitos praticados
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+- Composition API
+- `ref()`
+- `v-model`
+- `v-for`
+- Eventos `@click`
+- Funções JavaScript
+- Métodos `push()` e `filter()`
+- Flexbox
 
-## Project Setup
+## Objetivo
 
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
-=======
-# lista-produtos-vue
->>>>>>> 0f0e4344a50f61aed960c46776b212d1442ae65b
+Projeto desenvolvido como parte do meu processo de aprendizado em desenvolvimento web, com foco na prática de JavaScript e Vue.js.
