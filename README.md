@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # projeto-v
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -42,3 +43,6 @@ npm run build
 ```sh
 npm run lint
 ```
+=======
+# lista-produtos-vue
+>>>>>>> 0f0e4344a50f61aed960c46776b212d1442ae65b
